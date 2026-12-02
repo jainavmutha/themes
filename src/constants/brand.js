@@ -1,6 +1,6 @@
 export const DEFAULT_LOGO_URL =
   import.meta.env.VITE_DEFAULT_LOGO_URL ||
-  "https://drive.google.com/uc?export=view&id=1zPOSv3lHBukCB7QtZrD-oc3j8T8YxbYx";
+  "https://drive.google.com/uc?export=view&id=1vRa2MJrtB5Svh_7A7grBcQC0iJFMXCya";
 
 export const DEFAULT_SIGNATURE_URL =
   import.meta.env.VITE_DEFAULT_SIGNATURE_URL ||
